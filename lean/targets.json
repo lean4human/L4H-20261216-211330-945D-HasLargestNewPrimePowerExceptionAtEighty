@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211330-945D-HasLargestNewPrimePowerExceptionAtEighty",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f21ab9d77e44cc6560534b7a7a79bd7b2c9b0476a32afa5074aeaadd668a7d6a",
+      "source": {
+        "revision": "7df50046377c3c94e789bca6b2eaca2df1d457ed",
+        "path": "README.md",
+        "sha256": "16e22cd536134be00cf88f33673ee0a737097493034e310273af8124676fbd8b",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 429, the clause proposing 80 as the largest solution.",
+        "prior_credit": "Erdős and Selfridge record 80 as an exception and rule out further exceptions below 2500. Kenta Kitamura proves finiteness and verifies the classification through 80 in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $80$ the largest positive integer $n$ for which $V_1(n)=1$? This asserts both $V_1(80)=1$ and $n\\le 80$ for every positive $n$ satisfying $V_1(n)=1$.",
+          "title": "Erdős and Selfridge’s conjecture that 80 is the largest single-new-prime-power exception",
+          "value": "The greatest-element claim includes the verified membership of 80 and the conjectured global upper bound."
+        },
+        "zh": {
+          "statement": "$80$ 是否是满足 $V_1(n)=1$ 的最大正整数 $n$？命题要求 $V_1(80)=1$，且对每个满足 $V_1(n)=1$ 的正整数 $n$ 都有 $n\\le 80$。",
+          "title": "埃尔德什与塞尔弗里奇关于新出现完整素数幂因子数最大值为一的最大起点是 80 的猜想",
+          "value": "最大元素命题同时写明已经核实的 80 属于例外集，以及 80 是全局上界这一猜想。"
+        }
+      }
+    }
+  }
 }
